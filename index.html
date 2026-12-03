@@ -5,7 +5,7 @@
 .revenue-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px;margin:20px 0 24px}.revenue-summary article{padding:16px 20px;border:1px solid #d5e8e4;border-radius:12px;background:#eff7f5}.revenue-summary h3{font-size:1rem}.revenue-summary strong{display:block;color:#09675d;font-size:clamp(1.35rem,3vw,2rem);line-height:1.2}.revenue-summary small{display:block;margin-top:8px}
 .report-tabs{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.report-tabs a{padding:9px 16px;border:1px solid #d5e8e4;border-radius:10px;background:white;text-decoration:none;font-weight:650}.report-tabs a[aria-current="page"]{background:#08665b;color:white;border-color:#08665b}#metal h2{margin-top:24px}#metal p.note{margin-top:10px}
 .revenue-chart th:last-child{width:37%}.revenue-share{display:grid;grid-template-columns:minmax(75px,1fr) 4.5em;gap:12px;align-items:center}.revenue-track{display:block;height:10px;background:#e6eeef;border-radius:4px;overflow:hidden}.revenue-fill{display:block;height:100%;background:#137b70}.revenue-own{background:#a65a25}</style>
-<body><header><p>ГоркиLAND · Россия · 2025</p><h1>Анализ рынка и направления развития</h1><p>В дашборде собраны данные за 2025 год по трём направлениям: аттракционам, металлопроизводству и МАФам из стеклопластика.</p></header>
+<body><header><p>ГоркиLAND · Россия · 2025</p><h1>Анализ рынка и направления развития</h1><p>В дашборде собраны данные за 2025 год по парковым аттракционам, металлопроизводству, МАФам из стеклопластика, аниматронике и интерактивным аттракционам.</p></header>
 <section>
 <div class="revenue-summary">
   <article><h3>Выручка <span id="revenue-count"></span> компаний выборки</h3><strong id="revenue-total"></strong><small>Бухгалтерская выручка российских юрлиц за 2025 год, включая поставщика импортного оборудования «Италпарк».</small></article>
@@ -97,7 +97,7 @@
 <p><strong>Первое направление для проверки — запуск детской линейки.</strong> Для детской линейки стоит разработать несколько базовых моделей и собирать из них комплекты под площадь и бюджет парка. Индивидуальное оформление из стеклопластика можно предлагать как дополнительную опцию к базовому комплекту.</p>
 
 </section>
-<nav class="report-tabs" aria-label="Разделы отчёта"><a id="rides-tab" href="?view=revenue">Аттракционы</a><a id="metal-tab" href="?view=metal">Металлопроизводство</a><a id="glass-tab" href="?view=glass">МАФы из стеклопластика</a></nav>
+<nav class="report-tabs" aria-label="Разделы отчёта"><a id="rides-tab" href="?view=revenue">Аттракционы</a><a id="metal-tab" href="?view=metal">Металлопроизводство</a><a id="glass-tab" href="?view=glass">МАФы из стеклопластика</a><a id="animatronics-tab" href="?view=animatronics">Аниматроника и интерактивные аттракционы</a></nav>
 <section id="metal" hidden>
 <h1>Металлопроизводство</h1>
 <p>Россия · 2025 год · Металлоконструкции, металлообработка, павильоны, парковая мебель и МАФы</p>
@@ -237,9 +237,46 @@
 <tr><td>2025-1228567</td><td>Арт-объекты, кашпо и модульные скамейки, Лида, Беларусь</td><td>Начальная цена 149 050 бел. руб. за весь комплект. Цена изделий из стеклопластика отдельно не выделена.</td></tr>
 </tbody></table></div>
 </section>
+<section id="animatronics" hidden>
+<h2>Аниматроника и интерактивные аттракционы</h2>
+<p>Рынок оборудования для динопарков, тематических зон и интерактивных игровых пространств.</p>
+<h3 style="margin-top:24px">Выручка компаний за 2025 год</h3>
+<p>В таблице показана общая выручка каждого юридического лица. Продажи тематических и интерактивных изделий отдельно не раскрыты, поэтому доля этого сегмента в России не установлена.</p>
+<div class="scroll"><table><thead><tr><th>Компания</th><th>ИНН</th><th class="num">Выручка, руб.</th><th>Что производит или поставляет</th></tr></thead><tbody>
+<tr><td><a href="https://antouch.ru/">«Анкомп» / Antouch</a></td><td>7717103901</td><td class="num"><a href="https://b2b.house/company/OOO-ANKOMP_9651e53c-9eef-4d1a-be73-32cb9e79567a/">1 196 309 000</a><span class="revenue-track" aria-hidden="true"><span class="revenue-fill" style="width:100.00%"></span></span></td><td>Интерактивные полы, панели, доски и оборудование для переговорных.</td></tr>
+<tr><td><a href="https://playstand.ru/about/">«Стендап Инновации» / «Инновации детям»</a></td><td>7448159903</td><td class="num"><a href="https://b2b.house/company/OOO-STENDAP-INNOVACII_7657d459-a622-4418-b310-5ad208445669/">451 945 000</a><span class="revenue-track" aria-hidden="true"><span class="revenue-fill" style="width:37.78%"></span></span></td><td>Интерактивные песочницы, полы и развивающие комплексы для образовательных учреждений.</td></tr>
+<tr><td><a href="https://interactive-project.ru/projects/">«Интерактивная проекция» / Interactive Project</a></td><td>5018156199</td><td class="num"><a href="https://reputation.ru/ogrn/1135018002239">≈ 177 500 000</a><span class="revenue-track" aria-hidden="true"><span class="revenue-fill" style="width:14.84%"></span></span></td><td>Интерактивные полы, стены и песочницы для парков, ТЦ и образовательных учреждений.</td></tr>
+<tr><td><a href="https://dinomachine.ru/">«Диномашина»</a></td><td>4345490106</td><td class="num"><a href="https://b2b.house/company/OOO-DINOMASHINA_d4336f8f-6ad7-41de-be5c-1e9ea02daf79/financial-statements/">75 274 000</a><span class="revenue-track" aria-hidden="true"><span class="revenue-fill" style="width:6.29%"></span></span></td><td>Статичные и аниматронные фигуры, тематические зоны, проектирование и оснащение динопарков.</td></tr>
+<tr><td><a href="https://superpr.ru/product/attraktsion-dom-dinozavra/">«Супер Пиар»</a></td><td>7714700233</td><td class="num"><a href="https://www.testfirm.ru/result/7714700233_ooo-super-piar">46 812 000</a><span class="revenue-track" aria-hidden="true"><span class="revenue-fill" style="width:3.91%"></span></span></td><td>Парковые аттракционы, включая тематическую модель «Дом Динозавра».</td></tr>
+</tbody></table></div>
+<p style="margin-top:18px">У профильного производителя «Диномашина» чистая прибыль составила <strong>6&nbsp;010&nbsp;000 ₽</strong> за 2025 год, около <strong>8% выручки</strong>. За 2024 год выручка составила 53&nbsp;720&nbsp;000 ₽, чистая прибыль — 4&nbsp;924&nbsp;000 ₽. <a href="https://b2b.house/company/OOO-DINOMASHINA_d4336f8f-6ad7-41de-be5c-1e9ea02daf79/financial-statements/">Отчётность компании</a></p>
+<h3 style="margin-top:24px">Другие поставщики</h3>
+<div class="scroll"><table><thead><tr><th>Поставщик</th><th>Предложение</th><th>Выручка за 2025 год</th></tr></thead><tbody>
+<tr><td><a href="https://interractive.ru/">Interractive Solutions</a></td><td>Комплекты проекционных аттракционов для крытых парков. ИП Истомин Д. С., ИНН 744900568373.</td><td>В открытых источниках не подтверждена</td></tr>
+<tr><td><a href="https://evolution.moscow/privacy/">«Эволюция Интерактив»</a></td><td>Интерактивные полы, стены и песочницы. ИП Киндяков Ю. М., ИНН 773007015728, зарегистрирован в 2026 году.</td><td>По бренду за 2025 год не подтверждена</td></tr>
+<tr><td><a href="https://www.kawahdinosaur.com/zigong-factory/">Zigong Kawah, Китай</a></td><td>Стеклопластиковые и аниматронные фигуры, модели динозавров для катания.</td><td>Сумма продаж в России не подтверждена</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:24px">Спрос и цены оборудования</h3>
+<p>В мае 2025 года динопарк открылся в Пскове на территории «Волшебной горы». Московский парк «Сказка» предлагает динопарк с фотозонами и палеонтологической песочницей. <a href="https://gtrkpskov.ru/news-feed/vesti-pskov/35914-v-pskove-na-volshebnoj-gore-poselilis-dinozavry.html">Проект в Пскове</a> · <a href="https://parkskazka.com/places/dinopark/">Проект в Москве</a></p>
+<div class="scroll"><table><thead><tr><th>Позиция</th><th>Поставщик</th><th class="num">Цена предложения, руб.</th></tr></thead><tbody>
+<tr><td>Аниматронный конкавенатор</td><td><a href="https://dinomachine.ru/prices.html">«Диномашина»</a></td><td class="num">964&nbsp;260</td></tr>
+<tr><td>Три аниматронных конкавенатора</td><td><a href="https://dinomachine.ru/prices.html">«Диномашина»</a></td><td class="num">2&nbsp;892&nbsp;780</td></tr>
+<tr><td>Группа «Аллозавры на охоте»</td><td><a href="https://dinomachine.ru/prices.html">«Диномашина»</a></td><td class="num">5&nbsp;183&nbsp;310</td></tr>
+<tr><td>Базовый проекционный интерактивный пол</td><td><a href="https://evolution.moscow/interaktivnyj-pol/">«Эволюция Интерактив»</a></td><td class="num">от 93&nbsp;000</td></tr>
+</tbody></table></div>
+<h3 style="margin-top:24px">Поставки из Китая</h3>
+<p>Zigong Kawah показывает проекты в России, включая Карелию. Даты ввоза и суммы поставок за 2025 год не подтверждены. Код <strong>9508 29 000 0</strong> указан в декларации на 12 аниматронных динозавров другого производителя, Zigong Sanhe Robot Technology. Документ датирован июлем 2026 года. <a href="https://www.kawahdinosaur.com/ru/dino-park-russia/">Проекты Kawah</a> · <a href="https://www.xn----7sbajahheyaepn1ca0aveqcb0fxl.xn--p1acf/kompaniya/ooo-parkovaia-infrastruktura-1247700409912/">Карточка декларации</a></p>
+<p>За 2025 год Китай сообщил об экспорте в Россию на <strong>2&nbsp;694&nbsp;606 долл. США</strong> по коду HS 950829. Категория охватывает прочие парковые и водные аттракционы. Отдельных сумм по динозаврам и поставщикам в этой статистике нет. <a href="https://comtrade.un.org/en/">UN Comtrade</a></p>
+<h3 style="margin-top:24px">Выводы из анализа</h3>
+<div class="scroll"><table><thead><tr><th>Направление</th><th>Предложение для парков</th><th>От чего зависит прибыльность</th></tr></thead><tbody>
+<tr><td>Тематическая зона из стеклопластика</td><td>Серийный комплект из фигур, фотозоны и площадки для «раскопок». Индивидуальную окраску и оформление можно предложить отдельно.</td><td>Стоимость мастер-модели и формы, количество повторных заказов, себестоимость отливки, доставка и монтаж.</td></tr>
+<tr><td>Зона с интерактивным модулем</td><td>Тот же комплект с аниматронной фигурой или проекционной игрой от партнёра. Корпус, оформление и монтаж можно выполнить силами ГоркиLAND.</td><td>Цена привода или электроники, гарантия, запчасти и обслуживание на площадке.</td></tr>
+<tr><td>Детский аттракцион с посадкой</td><td>Тематическое оформление базовой модели детской линейки или разработка ездового динозавра.</td><td>Затраты на разработку, испытания, подтверждение соответствия и обслуживание.</td></tr>
+</tbody></table></div>
+</section>
 <script>
 const reportView = new URLSearchParams(location.search).get('view');
-const activeSection = reportView === 'metal' || reportView === 'glass' ? reportView : null;
+const activeSection = ['metal', 'glass', 'animatronics'].includes(reportView) ? reportView : null;
 const reportTabs = document.querySelector('.report-tabs');
 document.body.insertBefore(reportTabs, document.querySelector('section'));
 document.querySelector('#'+(activeSection || 'rides')+'-tab').setAttribute('aria-current', 'page');
